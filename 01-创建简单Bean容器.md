@@ -1,7 +1,0 @@
-- BeanDefinition
-
-用来表示Bean的定义信息，理论上应该要包含所有Bean构造和管理的信息。这里先使用一个Object来持有Bean对象。
-
-- BeanFactory
-
-使用了ConcurrentHashMap来对Bean的名称和Bean的定义来做映射。这样可以实现按照Bean名称来获取Bean的目的。
